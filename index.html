@@ -1,0 +1,414 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Torben Damgaard | Finance & Analytics</title>
+
+<style>
+:root {
+    --navy: #142b40;
+    --blue: #315c7d;
+    --gold: #b49a6b;
+    --light: #f4f6f8;
+    --text: #263746;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+    background: white;
+}
+
+nav {
+    background: var(--navy);
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    background: linear-gradient(120deg, #142b40, #294c66);
+    color: white;
+    padding: 100px 8%;
+}
+
+.eyebrow {
+    color: #d5bf98;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.2;
+    max-width: 850px;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 680px;
+    font-size: 19px;
+    color: #dce5ed;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 12px 10px 0 0;
+    background: white;
+    color: var(--navy);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.button.secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid #9aafbf;
+}
+
+section {
+    padding: 65px 8%;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    font-size: 30px;
+    color: var(--navy);
+    margin-top: 0;
+}
+
+.intro {
+    max-width: 850px;
+}
+
+.light {
+    background: var(--light);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #dce2e7;
+    border-top: 3px solid var(--blue);
+    padding: 28px;
+    border-radius: 5px;
+}
+
+.card h3 {
+    color: var(--navy);
+    margin-top: 0;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: var(--blue);
+    text-transform: uppercase;
+}
+
+.qualifications {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.qualification {
+    border: 1px solid #dce2e7;
+    padding: 20px;
+    flex: 1 1 200px;
+    border-radius: 5px;
+}
+
+.qualification strong {
+    font-size: 22px;
+    color: var(--navy);
+}
+
+footer {
+    background: var(--navy);
+    color: #dce5ed;
+    padding: 35px 8%;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 65px 6%;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin-bottom: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="brand">TORBEN DAMGAARD</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#advisory">Financial Advisory</a>
+        <a href="#research">Research</a>
+        <a href="#analytics">Analytics</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="eyebrow">
+        Finance · Investment · Analytics
+    </div>
+
+    <h1>Financial expertise.<br>Analytical thinking.</h1>
+
+    <p>
+        An international perspective on financial markets,
+        portfolio construction and data-driven decision-making.
+    </p>
+
+    <a class="button" href="#about">About me</a>
+    <a class="button secondary" href="#analytics">
+        Explore my work
+    </a>
+</header>
+
+<section id="about">
+    <h2>About me</h2>
+
+    <div class="intro">
+        <p>
+            I am a Danish financial services professional
+            based in Prague, Czech Republic, with an
+            international background and extensive experience
+            in investment services, institutional sales and
+            customer relationship management.
+        </p>
+
+        <p>
+            My professional interests include investment
+            analysis, asset allocation, risk management,
+            financial modelling and business intelligence.
+        </p>
+
+        <p>
+            This website brings together my professional
+            experience, ongoing education and independent
+            analytical projects.
+        </p>
+    </div>
+</section>
+
+<section id="advisory" class="light">
+    <h2>Financial Advisory</h2>
+
+    <p class="intro">
+        My professional background includes financial advisory,
+        investment portfolio analysis and long-term client
+        relationship management.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Portfolio Construction</h3>
+            <p>
+                Asset allocation, diversification and
+                long-term investment objectives.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Investment Analysis</h3>
+            <p>
+                Financial markets, investment research
+                and risk assessment.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Client Relationships</h3>
+            <p>
+                Clear communication, ongoing portfolio
+                reviews and financial education.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="research">
+    <h2>Research & Insights</h2>
+
+    <p class="intro">
+        A developing collection of independent research
+        and educational analysis covering financial markets,
+        economics and investment management.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="tag">Planned research</span>
+            <h3>Asset Allocation</h3>
+            <p>
+                Comparing traditional portfolio construction
+                with risk-based allocation strategies.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Planned research</span>
+            <h3>European Economy</h3>
+            <p>
+                Economic growth, inflation, employment
+                and structural trends across Europe.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Planned research</span>
+            <h3>Alternative Investments</h3>
+            <p>
+                Diversification, liquidity and the role
+                of alternative assets in portfolios.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="analytics" class="light">
+    <h2>Analytics & Projects</h2>
+
+    <p class="intro">
+        Practical applications of financial modelling,
+        data analysis and business intelligence.
+        Projects will be added as they are developed.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="tag">Planned project</span>
+            <h3>European Economic Dashboard</h3>
+            <p>
+                Power BI visualisations using publicly
+                available European economic data.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Planned project</span>
+            <h3>Portfolio Risk Analysis</h3>
+            <p>
+                Excel-based analysis of volatility,
+                correlation and portfolio diversification.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Planned project</span>
+            <h3>Financial Modelling</h3>
+            <p>
+                Company valuation, scenario analysis
+                and financial forecasting.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="qualifications">
+    <h2>Professional Qualifications</h2>
+
+    <div class="qualifications">
+
+        <div class="qualification">
+            <strong>FMVA®</strong>
+            <p>Financial Modeling & Valuation Analyst</p>
+        </div>
+
+        <div class="qualification">
+            <strong>CMSA®</strong>
+            <p>Capital Markets & Securities Analyst</p>
+        </div>
+
+        <div class="qualification">
+            <strong>CAIA</strong>
+            <p>Level I passed</p>
+        </div>
+
+        <div class="qualification">
+            <strong>BIDA®</strong>
+            <p>Business Intelligence & Data Analyst — in progress</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="light">
+    <h2>Contact</h2>
+    <p>Based in Prague, Czech Republic.</p>
+    <p>Languages: Danish and English.</p>
+    <p>Contact information will be added shortly.</p>
+</section>
+
+<footer>
+    <p>© 2026 Torben Damgaard. All rights reserved.</p>
+    <p>
+        This website is a personal professional portfolio.
+        Its content is for informational and educational
+        purposes and does not constitute an offer of
+        investment services or personalised investment advice.
+    </p>
+</footer>
+
+</body>
+</html>
